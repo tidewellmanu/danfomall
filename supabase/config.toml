@@ -1,0 +1,10 @@
+project_id = "YOUR_SUPABASE_PROJECT_ID"
+
+[functions.initiate-bachs-payment]
+verify_jwt = false
+
+[functions.bachs-webhook]
+verify_jwt = false
+
+[functions.expire-featured]
+verify_jwt = false
